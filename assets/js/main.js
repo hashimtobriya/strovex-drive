@@ -121,6 +121,7 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 // Particles (hero)
+
 const heroBg = document.querySelector('.hero-bg');
 if (heroBg) {
   for (let i = 0; i < 18; i++) {
